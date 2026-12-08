@@ -1,0 +1,7 @@
+extends: default
+configuration:
+  pageTitle: Setting Wiki
+  baseUrl: talandar.github.io/setting-wiki
+plugins:
+  - source: "@quartz-community/graph"
+    enabled: false # turn off a default plugin
