@@ -1,5 +1,7 @@
 In an attempt to generate some consistency in naming, I've taken some time with a few more-common languages to generate some baselines.  Player characters are always exceptions, and are not required to use these guides, but many (but not all!) NPCs will.  The hope is that, upon hearing a name, the party can make an educated guess as to what culture or country that name comes from.
 
+### Caelian, Khourisian, and 
+
 ## The Elvish Script
 Hyrallic, Yllyric, Illyvric, the three major Elvish languages, all share a script or writing system, and also a sound.  Hyralic is the national language of [[content/Places/Hyral/index|Hyral]], while Yllyric is used almost entirely by druids only - although Hyral also has the largest population of druids.
 
