@@ -1,0 +1,1 @@
+Hyral is a country in the north-east part of the larger part of the continent.  It is partially mountainous and partially forested, and is home to the largest populations of both the Wode Elves and High Elves.

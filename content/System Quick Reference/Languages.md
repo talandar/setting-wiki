@@ -7,7 +7,7 @@ Extant Languages
 | Caelian                 | Orden denizens                    | Common language of Orden                                                    |
 | Filliaric               | Angulotls                         |                                                                             |
 | The First Language      | Elder dragons                     | Language of magic                                                           |
-| Hyrallic                | High elves                        | Language of interspecies diplomacy                                          |
+| Hyrallic                | High elves                        | Language of interspecies diplomacy.  See                                    |
 | Illyvric                | Shadow elves                      |                                                                             |
 | Kalliak                 | Orcs                              | Offshoot of Zaliac                                                          |
 | Kethaic                 | Kobolds                           | Patois of Vastariax and Caelian                                             |
