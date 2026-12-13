@@ -1,6 +1,7 @@
 In an attempt to generate some consistency in naming, I've taken some time with a few more-common languages to generate some baselines.  Player characters are always exceptions, and are not required to use these guides, but many (but not all!) NPCs will.  The hope is that, upon hearing a name, the party can make an educated guess as to what culture or country that name comes from.
 
-### Caelian, Khourisian, and 
+### Caelian, Khourisian, and "Common"
+
 
 ## The Elvish Script
 Hyrallic, Yllyric, Illyvric, the three major Elvish languages, all share a script or writing system, and also a sound.  Hyralic is the national language of [[content/Places/Hyral/index|Hyral]], while Yllyric is used almost entirely by druids only - although Hyral also has the largest population of druids.
@@ -30,13 +31,13 @@ Some example constructions
 - mifosa
 
 ## The Stonefolk Script
-Zaliac, and it's offshoot Kalliak are romanized as constructed of triplets of consonant-vowel-consonant, separated by a stop, represented by an apostrophe.  Any vowel is reasonable, but the consonant set is somewhat limited:  g, j, k, m (as a second consonant only), p, s, t, x, z.
+Zaliac, and it's offshoot Kalliak are romanized as constructed of triplets of consonant-vowel-consonant, separated by a stop, represented by an apostrophe.  Any vowel is reasonable, but the consonant set is somewhat limited:  g, j, k, p, s, t, x, z, though -sh, -th, and -m can end a triplet.
 
-Person names are traditionally three triplets, where a family line shares the middle triplet.  Locations are typically two triplets, where the first triplet is indicitive of the kind of thing being named.
+Person names are traditionally three triplets, where a family line shares the middle triplet. Locations are typically two triplets, where the first triplet is indicative of the kind of thing being named.
 
 Some person names:
-- kam'zek'vat
-- jut'gax'zet
+- kam'zek'vath
+- jush'gax'zet
 - tam'ket'zag
 
 Place name types:
@@ -45,9 +46,9 @@ Place name types:
 	- pat'gik
 	- pat'suz
 	- pat'toj
-- maz:  this represents a mountainous feature
-	- maz'ket
-	- maz'tag
+- gaz:  this represents a mountainous feature
+	- gaz'ket
+	- gaz'tag
 - lax:  this represents a lake
 	- lax'zet
 	- lax'jut
