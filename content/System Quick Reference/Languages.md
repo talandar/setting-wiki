@@ -1,32 +1,32 @@
 Extant Languages
 
-| **Draw Steel Language** | **Ancestry**                      | **Notes**                                                                        |
-| ----------------------- | --------------------------------- | -------------------------------------------------------------------------------- |
-| Anjali                  | Devils, hobgoblins                | Language of contract law                                                         |
-| Axiomatic               | Memonek                           | Native language of Axiom, and the common language of the timescape by trade      |
-| Caelian                 | Orden denizens                    | Renamed as Common.  Used nearly everywhere civilized.                            |
-| Filliaric               | Angulotls                         |                                                                                  |
-| The First Language      | Elder dragons                     | Language of magic                                                                |
-| Hyrallic                | High elves                        | Language of interspecies diplomacy. See [[Names and Cultures#The Elvish Script]] |
-| Illyvric                | Shadow elves                      | See [[Names and Cultures#The Elvish Script]]                                     |
-| Kalliak                 | Orcs                              | Offshoot of Zaliac. See [[Names and Cultures#The Stonefolk Script]]              |
-| Kethaic                 | Kobolds                           | Patois of Vastariax and Caelian                                                  |
-| Khelt                   | Bugbears, fey                     | Offshoot of Kheltivari                                                           |
-| Khoursirian             | Polder, humans                    | Distant offshoot of Khamish. SEE                                                 |
-| High Kuric              | Bredbeddles, giants,ogres, trolls |                                                                                  |
-| Low Kuric               | Elementals                        |                                                                                  |
-| Mindspeech              | Voiceless talkers                 | A symbolic language shared among native telepaths                                |
-| Proto-Ctholl            | Lower demons                      | Incomplete precursor of Tholl                                                    |
-| Szetch                  | Goblins, radenwights              |                                                                                  |
-| Tholl                   | Higher demons, gnolls             |                                                                                  |
-| Urollialic              | Olothec                           |                                                                                  |
-| Variac                  | Olothec, trolls,voiceless talkers | Common language of the World Below                                               |
-| Vastariax               | Dragons, dragonknights            |                                                                                  |
-| Vhoric                  | Hakaan                            | Offshoot of the stone giant dialect of High Kuric                                |
-| Voll                    | Time raiders                      |                                                                                  |
-| Yllyric                 | Wode elves                        | Language of druids. See [[Names and Cultures#The Elvish Script]]                 |
-| Za’hariax               | Overminds                         |                                                                                  |
-| Zaliac                  | Dwarves                           | Language of engineering.  See [[Names and Cultures#The Stonefolk Script]]        |
+| **Draw Steel Language** | **Ancestry**                      | **Notes**                                                                                    |
+| ----------------------- | --------------------------------- | -------------------------------------------------------------------------------------------- |
+| Anjali                  | Devils, hobgoblins                | Language of contract law                                                                     |
+| Axiomatic               | Memonek                           | Native language of Axiom, and the common language of the timescape by trade                  |
+| Caelian                 | Orden denizens                    | Used nearly everywhere civilized - "Common"                                                  |
+| Filliaric               | Angulotls                         |                                                                                              |
+| The First Language      | Elder dragons                     | Language of magic                                                                            |
+| Hyrallic                | High elves                        | Language of interspecies diplomacy. See [[Names, Languages, and Cultures#The Elvish Script]] |
+| Illyvric                | Shadow elves                      | See [[Names, Languages, and Cultures#The Elvish Script]]                                     |
+| Kalliak                 | Orcs                              | Offshoot of Zaliac. See [[Names, Languages, and Cultures#The Stonefolk Script]]              |
+| Kethaic                 | Kobolds                           | Patois of Vastariax and Caelian                                                              |
+| Khelt                   | Bugbears, fey                     | Offshoot of Kheltivari                                                                       |
+| Khoursirian             | Polder, humans                    | Distant offshoot of Khamish. SEE                                                             |
+| High Kuric              | Bredbeddles, giants,ogres, trolls |                                                                                              |
+| Low Kuric               | Elementals                        |                                                                                              |
+| Mindspeech              | Voiceless talkers                 | A symbolic language shared among native telepaths                                            |
+| Proto-Ctholl            | Lower demons                      | Incomplete precursor of Tholl                                                                |
+| Szetch                  | Goblins, radenwights              |                                                                                              |
+| Tholl                   | Higher demons, gnolls             |                                                                                              |
+| Urollialic              | Olothec                           |                                                                                              |
+| Variac                  | Olothec, trolls,voiceless talkers | Common language of the World Below                                                           |
+| Vastariax               | Dragons, dragonknights            |                                                                                              |
+| Vhoric                  | Hakaan                            | Offshoot of the stone giant dialect of High Kuric                                            |
+| Voll                    | Time raiders                      |                                                                                              |
+| Yllyric                 | Wode elves                        | Language of druids. See [[Names, Languages, and Cultures#The Elvish Script]]                 |
+| Za’hariax               | Overminds                         |                                                                                              |
+| Zaliac                  | Dwarves                           | Language of engineering.  See [[Names, Languages, and Cultures#The Stonefolk Script]]        |
 
 Dead Languages 
 Dead languages are often encountered in ancient documents - very rarely spoken aloud, even by those who are proficient in the language.
