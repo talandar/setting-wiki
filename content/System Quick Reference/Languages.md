@@ -4,7 +4,7 @@ Extant Languages
 | ----------------------- | --------------------------------- | -------------------------------------------------------------------------------- |
 | Anjali                  | Devils, hobgoblins                | Language of contract law                                                         |
 | Axiomatic               | Memonek                           | Native language of Axiom, and the common language of the timescape by trade      |
-| Caelian                 | Orden denizens                    | Common language of Orden. SEE                                                    |
+| Caelian                 | Orden denizens                    | Renamed as Common.  Used nearly everywhere civilized.                            |
 | Filliaric               | Angulotls                         |                                                                                  |
 | The First Language      | Elder dragons                     | Language of magic                                                                |
 | Hyrallic                | High elves                        | Language of interspecies diplomacy. See [[Names and Cultures#The Elvish Script]] |
