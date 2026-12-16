@@ -1,31 +1,42 @@
 When building a character for this game, use the "setting sourcebook" in forge steel, selecting from the following languages, rather than the draw steel default set.  The languages below are valid 
 
 
-| Language Name | Commonly Spoken By                                               | Notes                                         |
-| ------------- | ---------------------------------------------------------------- | --------------------------------------------- |
-| Common        | Most civilized people                                            | See [[Names, Languages, and Cultures#Common]] |
-| Elvish        | Elves, citizens of [[content/Places/Sumano/index\|Sumano]]       |                                               |
-| Druidic       | Druids                                                           |                                               |
-| Shadespeak    | Shadow elves                                                     |                                               |
-| Dwarvish      | Dwarves, citizens of [[content/Places/Gaz'gath/index\|Gaz'gath]] |                                               |
-| Orcish        | Orcs                                                             |                                               |
-| Daoine        | Polder                                                           |                                               |
+### Common Languages
+
+| Language Name | Commonly Spoken By                                               | Notes                                            |
+| ------------- | ---------------------------------------------------------------- | ------------------------------------------------ |
+| Common        | Most civilized people                                            | See [[Names, Languages, and Cultures#Common]]    |
+| Elvish        | Elves, citizens of [[content/Places/Sumano/index\|Sumano]]       |                                                  |
+| Druidic       | Druids                                                           |                                                  |
+| Shadespeak    | Shadow elves                                                     |                                                  |
+| Dwarvish      | Dwarves, citizens of [[content/Places/Gaz'gath/index\|Gaz'gath]] |                                                  |
+| Orcish        | Orcs                                                             |                                                  |
+| Daoine        | Polder, Memonek, citizens of [[Domhan]]                          |                                                  |
+| ???           | Hakaan                                                           |                                                  |
+| Demonic       | Devils                                                           | Often used for contracts - very precise language |
+| Draconic      | Dragon Knights, True Dragons                                     |                                                  |
+| Archaic       | Scholars, some extraplanar or ancient entities                   | The language of magic, runes, etc.               |
+### Uncommon Languages
+
+| Language Name | Spoken By | Notes |
+| ------------- | --------- | ----- |
+|               |           |       |
 
 
 
 | equiv      | **Draw Steel Language** | **Ancestry**                      | **Notes**                                                                                    |
 | ---------- | ----------------------- | --------------------------------- | -------------------------------------------------------------------------------------------- |
-|            | Anjali                  | Devils, hobgoblins                | Language of contract law                                                                     |
-|            | Axiomatic               | Memonek                           | Native language of Axiom, and the common language of the timescape by trade                  |
+| Demonic    | Anjali                  | Devils, hobgoblins                | Language of contract law                                                                     |
+| daoine     | Axiomatic               | Memonek                           | Native language of Axiom, and the common language of the timescape by trade                  |
 | common     | Caelian                 | Orden denizens                    | Used nearly everywhere civilized - "Common"                                                  |
 |            | Filliaric               | Angulotls                         |                                                                                              |
-|            | The First Language      | Elder dragons                     | Language of magic                                                                            |
+| archaic    | The First Language      | Elder dragons                     | Language of magic                                                                            |
 | elvish     | Hyrallic                | High elves                        | Language of interspecies diplomacy. See [[Names, Languages, and Cultures#The Elvish Script]] |
 | shadespeak | Illyvric                | Shadow elves                      | See [[Names, Languages, and Cultures#The Elvish Script]]                                     |
 | orcish     | Kalliak                 | Orcs                              | Offshoot of Zaliac. See [[Names, Languages, and Cultures#The Stonefolk Script]]              |
 |            | Kethaic                 | Kobolds                           | Patois of Vastariax and Caelian                                                              |
 |            | Khelt                   | Bugbears, fey                     | Offshoot of Kheltivari                                                                       |
-|            | Khoursirian             | Polder, humans                    | Distant offshoot of Khamish. SEE                                                             |
+| daoine     | Khoursirian             | Polder, humans                    | Distant offshoot of Khamish. SEE                                                             |
 |            | High Kuric              | Bredbeddles, giants,ogres, trolls |                                                                                              |
 |            | Low Kuric               | Elementals                        |                                                                                              |
 |            | Mindspeech              | Voiceless talkers                 | A symbolic language shared among native telepaths                                            |

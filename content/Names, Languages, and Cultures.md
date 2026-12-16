@@ -58,4 +58,4 @@ Place name types:
 
 
 ## Daoine
-The language used by the polder of [[]]
+The language used by the [[Polder]] and [[Memonek]] of [[Domhan]].  For our purposes, Daoine is effectively Irish - Irish names and sounds denote use of Daoine.
