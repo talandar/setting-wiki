@@ -1,0 +1,1 @@
+The N'Jara kindom is a magitech powerhouse
