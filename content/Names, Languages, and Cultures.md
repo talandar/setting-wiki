@@ -32,7 +32,7 @@ Some example constructions
 - mifosa
 
 ## The Stonefolk Script
-Dwarvish, Hakaan, and Orcish are romanized as constructed of triplets of consonant-vowel-consonant, separated by a stop, represented by an apostrophe.  Any vowel is reasonable, but the consonant set is somewhat limited:  g, j, k, p, s, t, x, z, though -sh, -th, and -m can end a triplet.
+Used primarily in [[content/Places/Jash'zan/index|Jash'zan]] and [[content/Places/Gaz'gath/index|Gaz'gath]], Dwarvish, Hakaan, and Orcish are romanized as constructed of triplets of consonant-vowel-consonant, separated by a stop, represented by an apostrophe.  Any vowel is reasonable, but the consonant set is somewhat limited:  g, j, k, p, s, t, x, z, though -sh, -th, and -m can end a triplet.
 
 Person names are traditionally three triplets, where a family line shares the middle triplet. Locations are typically two triplets, where the first triplet is indicative of the kind of thing being named.
 
@@ -57,15 +57,17 @@ Place name types:
 	- laz'zet (this would be likely to feed the above "lax'zet"  lake, as an example)
 
 ## Daoine
-The language used by the  of [[content/Places/Domhan/index]].  For our purposes, Daoine is effectively Irish - Irish names and sounds denote use of Daoine.
+The language used by the  of [[content/Places/Domhan/index|Domhan]].  For our purposes, Daoine is effectively Irish - Irish names and sounds denote use of Daoine.
 
 ## G'Tez
-The language used by the inhabitants of the N'Jara kingdom is characterized by a rhythmic pattern of consonant, (stop), syllable(s), with that pattern repeating for longer names or words.  In this case, names are often a pair of these patterns, with family name first, and given name second.  Location names are usually a single pattern.
+The language used by the inhabitants of the [[content/Places/N'Jara/index|N'Jara kingdom]] is characterized by a rhythmic pattern of consonant, (stop), syllable(s), with that pattern repeating for longer names or words.  In this case, names are often a pair of these patterns, with family name first, and given name second.  Location names are usually a single pattern.
 Name examples:
-- G'Tez
+- G'Tor
 - N'Jara
 - A'Lun T'Nera (Family name A'Lun, given name T'Nera)
 - B'Fulo
 - K'ara
 
 
+## name?
+a language characterized by smooth sounds and a lack of 
