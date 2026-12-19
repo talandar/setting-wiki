@@ -70,4 +70,7 @@ Name examples:
 
 
 ## name?
-a language characterized by smooth sounds and a lack of 
+The language used primarily in (LOCATION) a language characterized by smooth sounds.  Often difficult for non-native speakers to understand because those very proficient in the language speak in such a way as to effectively remove spacing between words.  Names and words without harsh stops, lacking letters like P, K, etc, may be indicitive of (NAME).  Person names are often two words, with the given name first, and the family name second.
+Name Examples:
+- Shalen
+- Marara
