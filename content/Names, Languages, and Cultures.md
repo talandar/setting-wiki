@@ -5,7 +5,7 @@ Common is the standard trade and communication language used between cultures.  
 
 ## The Elvish Script
 (High Elvish, Druidic, Shadespeak)
-The three major Elvish languages all share a writing system and also a sound.  Elvish is the national language of [[content/Places/Sumano/index|Sumano]], while Druidic is used almost entirely by druids only - although Sumano also has the largest population of druids, so there is much overlap
+The three major Elvish languages all share a writing system and also a sound.  Elvish is the national language of [[content/Places/Sumano/index|Sumano]] and [[content/Places/Lomewe/index|Lomewe]], while Druidic is used almost entirely by druids only - although Sumano also has the largest population of druids, so there is much overlap
 
 The elvish script uses a sort of japanese-style word construction - a word is built up of syllables of 
 consonant-vowel pairs in a limited set as represented in the chart below
@@ -56,21 +56,20 @@ Place name types:
 - laz:  this represents moving water - a river, waterfall, etc
 	- laz'zet (this would be likely to feed the above "lax'zet"  lake, as an example)
 
-## Daoine
-The language used by the  of [[content/Places/Domhan/index|Domhan]].  For our purposes, Daoine is effectively Irish - Irish names and sounds denote use of Daoine.
+## Faoine
+The language used by the  of [[content/Places/Shahan/index|Shahan]].  Faoine is characterized by a smooth sound, lacking the strict structure of the elvish scripts.  Typically spoken Faoine will run together, making it difficult for non-speakers to detect word borders.  Names without hard stops, and which may not match the rules of Elvish, are likely Faoine.  Faoine person names tend to be said together, but are technically made up of a given and family name.
+Name Examples:
+- Sharesi
+- Arala
+- Unwira
+- Athue
+- Heirlarashe (given name Heirla, family name Arashe.  In this case, the doubled a is dropped for aesthetic reasons.)
 
 ## G'Tez
-The language used by the inhabitants of the [[content/Places/N'Jara/index|N'Jara kingdom]] is characterized by a rhythmic pattern of consonant, (stop), syllable(s), with that pattern repeating for longer names or words.  In this case, names are often a pair of these patterns, with family name first, and given name second.  Location names are usually a single pattern.
+The language used by the inhabitants of the [[content/Places/N'Jara/index|N'Jara kingdom]] and the city-state of [[content/Places/T'Wen/index|T'Wen]] is characterized by a rhythmic pattern of consonant, (stop), syllable(s), with that pattern repeating for longer names or words.  In this case, names are often a pair of these patterns, with family name first, and given name second.  Location names are usually a single pattern.
 Name examples:
 - G'Tor
 - N'Jara
 - A'Lun T'Nera (Family name A'Lun, given name T'Nera)
 - B'Fulo
 - K'ara
-
-
-## name?
-The language used primarily in (LOCATION) a language characterized by smooth sounds.  Often difficult for non-native speakers to understand because those very proficient in the language speak in such a way as to effectively remove spacing between words.  Names and words without harsh stops, lacking letters like P, K, etc, may be indicitive of (NAME).  Person names are often two words, with the given name first, and the family name second.
-Name Examples:
-- Shalen
-- Marara

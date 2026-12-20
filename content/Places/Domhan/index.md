@@ -1,1 +1,0 @@
-What if there's no index?
