@@ -14,6 +14,7 @@ Meanwhile, a new type of monster, dubbed MONSTER_NAME_HERE have started to rise.
 - drastically reduced shipping cost means higher profit margins, NOT reduced prices
 - move towards oligarchy by the rich
 - Increase in monster attacks
+- Fight over Lomewe escalates into a kind of world-war style everyone-in situation?
 
 **SECRETS**
 ------------------------------

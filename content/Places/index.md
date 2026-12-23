@@ -15,8 +15,8 @@ discovery of the person-forge
 elves of the peaks, elves of the woods
 
 # The Minor Powers
-## Lomewe
-The major delta
+## [[content/Places/Lomewe/index|Lomewe]]
+The major delta, the food producing capital of the continent.
 
 ## T'Wen
 A tenuously held state

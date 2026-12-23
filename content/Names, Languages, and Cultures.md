@@ -63,7 +63,7 @@ Name Examples:
 - Arala
 - Unwira
 - Athue
-- Heirlarashe (given name Heirla, family name Arashe.  In this case, the doubled a is dropped for aesthetic reasons.)
+- Hyrlarashe (given name Hyrla, family name Arashe.  In this case, the doubled a is dropped for aesthetic reasons.)
 
 ## G'Tez
 The language used by the inhabitants of the [[content/Places/N'Jara/index|N'Jara kingdom]] and the city-state of [[content/Places/T'Wen/index|T'Wen]] is characterized by a rhythmic pattern of consonant, (stop), syllable(s), with that pattern repeating for longer names or words.  In this case, names are often a pair of these patterns, with family name first, and given name second.  Location names are usually a single pattern.
